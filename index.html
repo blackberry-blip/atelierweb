@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Atelier — Anurag & Sneha Negi. Mural artists and sketch artists from the Himalayas. Government commissions, commercial murals, canvas art for sale.">
+  <meta property="og:title" content="Atelier — Anurag & Sneha Negi">
+  <meta property="og:description" content="Two self-made artists. One shared vision. Murals and sketches that make the world say wow.">
+  <title>Atelier — Anurag & Sneha Negi</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎨</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Nunito:wght@300;400;600;700&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════ INTRO CURTAIN ═══════ -->
+  <div id="intro" aria-hidden="true">
+    <div class="intro-inner">
+      <p class="intro-sub">welcome to</p>
+      <h1 class="intro-title">Atelier</h1>
+      <div class="intro-line"></div>
+      <p class="intro-names">Anurag &amp; Sneha Negi</p>
+    </div>
+  </div>
+
+  <!-- ═══════ NAV ═══════ -->
+  <nav id="nav">
+    <a href="#top" class="nav-name">Atelier</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul id="nav-menu">
+      <li><a href="#portfolio">Works</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══════ HERO ═══════ -->
+  <section id="top" class="hero">
+
+    <!-- Floating paint blobs -->
+    <div class="blob b1"></div>
+    <div class="blob b2"></div>
+    <div class="blob b3"></div>
+    <div class="blob b4"></div>
+    <div class="blob b5"></div>
+    <div class="blob b6"></div>
+
+    <!-- Hero image with parallax -->
+    <div class="hero-img-wrap">
+      <picture>
+        <source media="(max-width: 600px)" srcset="pics/WhatsApp%20Image%202026-05-31%20at%2010.43.41%20AM.jpeg">
+        <img id="hero-img" src="pics/painting-07.jpeg" alt="Atelier — featured artwork">
+      </picture>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <!-- Hero text -->
+    <div class="hero-text">
+      <span class="hero-eyebrow ai" style="--d:.05s">Anurag &amp; Sneha Negi</span>
+      <h1 class="ai" style="--d:.25s">Atelier</h1>
+      <p class="hero-sub ai" style="--d:.5s">Mural Artists &nbsp;·&nbsp; Sketch Artists</p>
+      <div class="hero-btns ai" style="--d:.75s">
+        <a href="#portfolio" class="btn-primary">Explore the Work</a>
+        <a href="#contact" class="btn-outline">Book Your Wall</a>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="scroll-cue ai" style="--d:1.1s">
+      <span>scroll to walk through</span>
+      <div class="scroll-rail"><div class="scroll-runner"></div></div>
+    </div>
+
+    <!-- ── MOBILE ONLY: About snapshot inside hero ── -->
+    <div class="hero-about-mob">
+      <div class="ham-img">
+        <img src="pics/painting-08.jpeg" alt="Anurag sketching in the studio">
+      </div>
+      <div class="ham-txt">
+        <span class="ham-script">Two artists. One vision.</span>
+        <p>Anurag &amp; Sneha Negi &mdash; self-taught mural &amp; sketch artists born from the Himalayas, making walls say <em>wow.</em></p>
+      </div>
+    </div>
+
+    <!-- ── MOBILE ONLY: Page navigation buttons ── -->
+    <div class="hero-mob-ctas">
+      <button class="btn-primary" id="m-btn-works">See Our Works</button>
+      <button class="btn-outline" id="m-btn-contact">Get in Touch</button>
+    </div>
+
+  </section>
+
+  <!-- ═══════ PORTFOLIO — WALK-THROUGH GALLERY ═══════ -->
+  <main id="portfolio">
+
+    <!-- ── MOBILE: Works page topbar ── -->
+    <div class="m-topbar" id="m-topbar-works">
+      <button class="m-back" id="m-back-works">&#8592; Atelier</button>
+      <span class="m-topbar-title">Our Works</span>
+    </div>
+
+    <!-- ─── Room 01: Public Murals ─── -->
+    <section class="room room--public">
+      <div class="room-header reveal">
+        <div class="room-num-wrap"><span class="room-num">01</span></div>
+        <div class="room-meta">
+          <h2 class="room-name">Public Murals</h2>
+          <p class="room-desc">Government commissioned works across Himachal Pradesh</p>
+        </div>
+      </div>
+      <div class="room-grid room-grid--public">
+
+        <div class="art-card art-card--featured reveal"
+             data-src="pics/painting-01.jpeg"
+             data-title="A Tribute in Colour">
+          <div class="art-frame">
+            <img src="pics/painting-01.jpeg" alt="Gandhi mural" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=Enquiry — A Tribute in Colour&body=Hi! I'd love to know more about this public mural work." class="btn-enquire" onclick="event.stopPropagation()">Enquire About This</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--govt">Government Commission</span>
+          </div>
+        </div>
+
+        <div class="art-card reveal" style="--rd:.18s"
+             data-src="pics/painting-06.jpeg"
+             data-title="Reduce. Reuse. Recycle.">
+          <div class="art-frame">
+            <img src="pics/painting-06.jpeg" alt="RRR Centre Shimla mural" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=Enquiry — Reduce Reuse Recycle Mural&body=Hi! I'd love to know more about this Municipal Corporation Shimla commission." class="btn-enquire" onclick="event.stopPropagation()">Enquire About This</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--govt">Municipal Corporation, Shimla</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="room-divider reveal"><span>·</span></div>
+
+    <!-- ─── Room 02: Commercial & Private Murals ─── -->
+    <section class="room room--commercial">
+      <div class="room-header reveal">
+        <div class="room-num-wrap"><span class="room-num">02</span></div>
+        <div class="room-meta">
+          <h2 class="room-name">Commercial &amp; Private Murals</h2>
+          <p class="room-desc">Indoor walls, cafés, private spaces — stories made permanent</p>
+        </div>
+      </div>
+      <div class="room-grid room-grid--commercial">
+
+        <div class="art-card reveal"
+             data-src="pics/painting-04.jpeg"
+             data-title="The Free One">
+          <div class="art-frame">
+            <img src="pics/painting-04.jpeg" alt="Paragliding mural" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want a mural like — The Free One&body=Hi! I saw this mural on your website and would love something similar for my space." class="btn-buy" onclick="event.stopPropagation()">Book a Wall Like This</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--comm">Commercial Commission</span>
+          </div>
+        </div>
+
+        <div class="art-card reveal" style="--rd:.18s"
+             data-src="pics/painting-05.jpeg"
+             data-title="Bharal — Spirit of the Himalayas">
+          <div class="art-frame">
+            <img src="pics/painting-05.jpeg" alt="Mountain goat Bharal mural" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want a mural like — Bharal Spirit of the Himalayas&body=Hi! I saw this mural on your website and would love something similar." class="btn-buy" onclick="event.stopPropagation()">Book a Wall Like This</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--comm">Private Commission</span>
+          </div>
+        </div>
+
+        <div class="art-card reveal" style="--rd:.28s"
+             data-src="pics/WhatsApp%20Image%202026-05-31%20at%2010.43.43%20AM.jpeg"
+             data-title="The Ascent">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.43.43%20AM.jpeg" alt="Mountain climber mural" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want a mural like — The Ascent&body=Hi! I saw this mural on your website and would love something similar for my space." class="btn-buy" onclick="event.stopPropagation()">Book a Wall Like This</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--comm">Commercial Commission</span>
+          </div>
+        </div>
+
+        <div class="art-card reveal" style="--rd:.38s"
+             data-src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.13%20AM.jpeg"
+             data-title="First Track">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.13%20AM.jpeg" alt="Skier mural" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want a mural like — First Track&body=Hi! I saw this mural on your website and would love something similar for my space." class="btn-buy" onclick="event.stopPropagation()">Book a Wall Like This</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--comm">Commercial Commission</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="room-divider reveal"><span>·</span></div>
+
+    <!-- ─── Room 03: Canvas Art ─── -->
+    <section class="room room--canvas">
+      <div class="room-header reveal">
+        <div class="room-num-wrap"><span class="room-num">03</span></div>
+        <div class="room-meta">
+          <h2 class="room-name">Canvas Art</h2>
+          <p class="room-desc">Original pieces — available to own, forever yours</p>
+        </div>
+      </div>
+      <div class="room-grid room-grid--canvas">
+
+        <div class="art-card art-card--featured reveal"
+             data-src="pics/painting-02.jpeg"
+             data-title="Devī">
+          <div class="art-frame art-frame--gallery">
+            <img src="pics/painting-02.jpeg" alt="Krishna portrait canvas" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Devī&body=Hi! I saw Devī on your website and I'd love to buy it. Please share availability and pricing." class="btn-buy" onclick="event.stopPropagation()">Buy Original</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Devī&body=Hi! What is the price for Devī?" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--sale">Original Canvas · Available</span>
+          </div>
+        </div>
+
+        <div class="art-card reveal" style="--rd:.14s"
+             data-src="pics/painting-03.jpeg"
+             data-title="The Hills Remember">
+          <div class="art-frame art-frame--gallery">
+            <img src="pics/painting-03.jpeg" alt="Himalayan village canvas" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — The Hills Remember&body=Hi! I saw The Hills Remember on your website and I'd love to buy it." class="btn-buy" onclick="event.stopPropagation()">Buy Original</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — The Hills Remember" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--sale">Original Canvas · Available</span>
+          </div>
+        </div>
+
+        <div class="art-card reveal" style="--rd:.28s"
+             data-src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.08%20PM.jpeg"
+             data-title="Golden Hour">
+          <div class="art-frame art-frame--gallery">
+            <img src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.08%20PM.jpeg" alt="Golden retriever watercolor" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Golden Hour&body=Hi! I saw Golden Hour on your website and I'd love to buy it." class="btn-buy" onclick="event.stopPropagation()">Buy Original</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Golden Hour" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--sale">Watercolor · Available</span>
+          </div>
+        </div>
+
+        <div class="art-card reveal" style="--rd:.42s"
+             data-src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.20%20AM%20(1).jpeg"
+             data-title="The Rivals">
+          <div class="art-frame art-frame--gallery">
+            <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.20%20AM%20(1).jpeg" alt="Ibex at sunset canvas painting" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — The Rivals&body=Hi! I saw The Rivals on your website and I'd love to buy it. Please share availability and pricing." class="btn-buy" onclick="event.stopPropagation()">Buy Original</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — The Rivals" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--sale">Canvas · Available</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="room-divider reveal"><span>·</span></div>
+
+    <!-- ─── Room 04: Sketches & Watercolors ─── -->
+    <section class="room room--sketch">
+      <div class="room-header reveal">
+        <div class="room-num-wrap"><span class="room-num">04</span></div>
+        <div class="room-meta">
+          <h2 class="room-name">Sketches &amp; Watercolors</h2>
+          <p class="room-desc">The intimate side — personal work, late nights, raw expression</p>
+        </div>
+      </div>
+      <div class="room-grid room-grid--sketch">
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:-2.5deg;--rd:.05s"
+             data-src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.06%20PM.jpeg"
+             data-title="Expression Study">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.06%20PM.jpeg" alt="Nose and lips watercolor study" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Expression Study" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Expression Study" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Watercolor · Sneha Negi</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:1.8deg;--rd:.12s"
+             data-src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.09%20PM.jpeg"
+             data-title="Life &amp; Death">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.09%20PM.jpeg" alt="Rose skull watercolor" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Life and Death" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Life and Death" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Watercolor on Paper</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:-1.2deg;--rd:.2s"
+             data-src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.09%20PM%20(1).jpeg"
+             data-title="The Roar">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.09%20PM%20(1).jpeg" alt="Lion watercolor" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — The Roar" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — The Roar" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Ink &amp; Watercolor</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:2.2deg;--rd:.08s"
+             data-src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.09%20PM%20(2).jpeg"
+             data-title="Kinnauri Bride">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.09%20PM%20(2).jpeg" alt="Kinnauri Bride illustration" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Kinnauri Bride" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Kinnauri Bride" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Illustration · Cultural Series</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:-1.6deg;--rd:.16s"
+             data-src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.10%20PM.jpeg"
+             data-title="Windows">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-29%20at%2010.51.10%20PM.jpeg" alt="Colorful eyes watercolor" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Windows" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Windows" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Watercolor Study · Sneha Negi</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:1.4deg;--rd:.22s"
+             data-src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.17%20AM.jpeg"
+             data-title="Children of Kinnaur">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.17%20AM.jpeg" alt="Kinnauri figures charcoal sketch" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Children of Kinnaur" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Children of Kinnaur" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Charcoal &amp; Ink · Cultural Series</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:-2.1deg;--rd:.3s"
+             data-src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.17%20AM%20(1).jpeg"
+             data-title="The Merchant's Memory">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.17%20AM%20(1).jpeg" alt="Himachali merchant pencil sketch" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — The Merchant's Memory" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — The Merchant's Memory" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Pencil · Himachal Series</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:1.7deg;--rd:.1s"
+             data-src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.17%20AM%20(2).jpeg"
+             data-title="Sacred">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.17%20AM%20(2).jpeg" alt="Temple deity detailed pencil sketch" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Sacred" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Sacred" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Pencil · Himachal Series</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:-1.3deg;--rd:.25s"
+             data-src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.18%20AM.jpeg"
+             data-title="The Prayer">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.18%20AM.jpeg" alt="Old woman with prayer wheel charcoal" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — The Prayer" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — The Prayer" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Charcoal on Black · Anurag Negi</span>
+          </div>
+        </div>
+
+        <div class="art-card art-card--polaroid reveal" style="--rot:2.4deg;--rd:.18s"
+             data-src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.20%20AM.jpeg"
+             data-title="Fire &amp; Bloom">
+          <div class="art-frame">
+            <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.20%20AM.jpeg" alt="Dragon with roses ink and charcoal" loading="lazy">
+            <div class="art-overlay">
+              <a href="mailto:negianurag340@gmail.com?subject=I want to buy — Fire and Bloom" class="btn-buy" onclick="event.stopPropagation()">Buy Art</a>
+              <a href="mailto:negianurag340@gmail.com?subject=Price enquiry — Fire and Bloom" class="btn-price" onclick="event.stopPropagation()">Ask Price</a>
+            </div>
+          </div>
+          <div class="art-info">
+            <span class="art-tag art-tag--personal">Charcoal &amp; Ink</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Book CTA at end of portfolio -->
+      <div class="portfolio-cta reveal">
+        <p class="portfolio-cta-text">Got a wall that deserves a story?</p>
+        <a href="#contact" class="btn-primary btn-primary--lg">Book Your Wall Now</a>
+      </div>
+
+    </section>
+
+    <div class="room-divider reveal"><span>·</span></div>
+
+    <!-- ─── In the Making: process / BTS strip ─── -->
+    <section class="process-section">
+      <div class="process-head reveal">
+        <div class="room-num-wrap"><span class="room-num">✦</span></div>
+        <div class="room-meta">
+          <h2 class="room-name">In the Making</h2>
+          <p class="room-desc">Before the colour, there's the hand. Before the wall, there's the vision.</p>
+        </div>
+      </div>
+      <div class="process-strip">
+
+        <div class="process-frame reveal">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.43.41%20AM.jpeg" alt="Anurag sketching at desk under ring light" loading="lazy">
+          <p class="process-caption">The late-night sketch that starts it all</p>
+        </div>
+
+        <div class="process-frame reveal" style="--rd:.08s">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.59.45%20AM.jpeg" alt="Anurag on scaffolding painting an outdoor mural" loading="lazy">
+          <p class="process-caption">Scaling up — painting live on an outdoor wall</p>
+        </div>
+
+        <div class="process-frame reveal" style="--rd:.16s">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.59.44%20AM.jpeg" alt="Anurag close up on ladder painting outdoor mural" loading="lazy">
+          <p class="process-caption">Close enough to feel every stroke</p>
+        </div>
+
+        <div class="process-frame reveal" style="--rd:.24s">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.05%20AM.jpeg" alt="Anurag drawing the outline on an indoor wall" loading="lazy">
+          <p class="process-caption">The outline — where the idea becomes real</p>
+        </div>
+
+        <div class="process-frame reveal" style="--rd:.32s">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.05%20AM%20(1).jpeg" alt="Sneha painting the mountain climber mural" loading="lazy">
+          <p class="process-caption">Sneha adding life, colour by colour</p>
+        </div>
+
+        <div class="process-frame reveal" style="--rd:.40s">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.16%20AM.jpeg" alt="Sneha painting a large woman's eye and flower mural" loading="lazy">
+          <p class="process-caption">Every eyelash counted — Sneha on the big piece</p>
+        </div>
+
+        <div class="process-frame reveal" style="--rd:.48s">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.59.45%20AM%20(1).jpeg" alt="Sneha painting a temple and mountain scene mural in a shop" loading="lazy">
+          <p class="process-caption">A Himachal scene taking shape in a local shop</p>
+        </div>
+
+        <div class="process-frame reveal" style="--rd:.56s">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.00%20AM.jpeg" alt="Anurag presenting a portrait sketch to an official at a public event" loading="lazy">
+          <p class="process-caption">A portrait gifted — government commission delivered</p>
+        </div>
+
+        <div class="process-frame reveal" style="--rd:.64s">
+          <img src="pics/WhatsApp%20Image%202026-05-31%20at%2010.44.24%20AM.jpeg" alt="Anurag in his studio holding two framed sketches" loading="lazy">
+          <p class="process-caption">The studio, lined with stories yet to find their wall</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════ ABOUT ═══════ -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-img reveal">
+        <img src="pics/painting-08.jpeg" alt="Anurag sketching in his studio">
+        <div class="about-img-caption">The studio, late night — where it all begins</div>
+      </div>
+      <div class="about-text reveal" style="--rd:.2s">
+        <h2 class="section-title">About</h2>
+        <p class="about-handwrite">Two artists. One vision.</p>
+        <p>
+          We are <strong>Anurag</strong> and <strong>Sneha Negi</strong> — mural artists and sketch artists
+          who began their journey in 2024, entirely self-taught, entirely self-driven.
+        </p>
+        <p>
+          From the first stroke to the last detail, everything we make is drawn from the soul of the Himalayas —
+          its colours, its textures, its silence. Anurag brings the boldness of large-scale murals;
+          Sneha brings the finesse of intricate sketching and watercolour. Together, we create what the world calls <em>wow.</em>
+        </p>
+        <p>
+          Based in the hills. Working everywhere. Open to wall commissions,
+          art collaborations, and every conversation in between.
+        </p>
+        <a href="#contact" class="btn-primary" style="margin-top:12px;display:inline-block">Let's Work Together</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════ CONTACT ═══════ -->
+  <section id="contact">
+
+    <!-- ── MOBILE: Contact page topbar ── -->
+    <div class="m-topbar" id="m-topbar-contact">
+      <button class="m-back" id="m-back-contact">&#8592; Atelier</button>
+    </div>
+
+    <div class="contact-inner">
+      <h2 class="section-title">Contact</h2>
+      <p class="contact-tagline">Got a wall? Got a vision? Let's talk.</p>
+      <div class="contact-links">
+        <a href="mailto:negianurag340@gmail.com" class="contact-card reveal">
+          <span class="contact-icon">✉</span>
+          <div>
+            <span class="contact-label">Email us</span>
+            <span class="contact-val">negianurag340@gmail.com</span>
+          </div>
+        </a>
+        <a href="https://wa.me/917807704803?text=Hi!%20I%20found%20you%20on%20Atelier%20and%20would%20love%20to%20connect." target="_blank" rel="noopener" class="contact-card contact-card--wa reveal" style="--rd:.12s">
+          <span class="contact-icon">💬</span>
+          <div>
+            <span class="contact-label">WhatsApp us</span>
+            <span class="contact-val">+91 78077 04803</span>
+          </div>
+        </a>
+        <a href="tel:+917807704803" class="contact-card reveal" style="--rd:.22s">
+          <span class="contact-icon">📞</span>
+          <div>
+            <span class="contact-label">Call us</span>
+            <span class="contact-val">+91 78077 04803</span>
+          </div>
+        </a>
+      </div>
+      <div class="socials">
+        <a href="https://instagram.com/anurag.atelier" target="_blank" rel="noopener">@anurag.atelier on Instagram</a>
+      </div>
+    </div>
+    <!-- ── MOBILE: footer note inside contact page ── -->
+    <p class="m-footer-note">&copy; 2026 Atelier &mdash; Anurag &amp; Sneha Negi. All rights reserved.</p>
+  </section>
+
+  <footer>
+    <span>&copy; 2026 Atelier &mdash; Anurag &amp; Sneha Negi. All rights reserved.</span>
+  </footer>
+
+  <!-- ═══════ FLOATING BOOK BUTTON ═══════ -->
+  <a href="#contact" class="float-cta" id="float-cta">
+    <span class="float-cta-icon">&#x1F58C;</span>
+    <span class="float-cta-text">Book Your Wall</span>
+  </a>
+
+  <!-- ═══════ LIGHTBOX ═══════ -->
+  <div id="lightbox" aria-hidden="true">
+    <button id="lb-close" aria-label="Close">&times;</button>
+    <button id="lb-prev" aria-label="Previous">&#8592;</button>
+    <button id="lb-next" aria-label="Next">&#8594;</button>
+    <img id="lb-img" src="" alt="">
+    <p id="lb-title"></p>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
